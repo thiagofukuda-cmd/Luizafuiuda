@@ -507,7 +507,7 @@ function drawBuilding(x0, halfW, halfH, p){
 
   for (let r=-1; r<=Math.ceil(halfH/rowH)+1; r++){
     const rowIndex = baseRow + r;
-    const y = r*rowH - offset;
+    const y = r*rowH + offset;
     for (let c=0; c<CFG.LANES*2; c++){
       const lit = hash(rowIndex, c, p.skylineSeed+7) > 0.62;
       const wx = x0 + c*colW + colW*0.18;
